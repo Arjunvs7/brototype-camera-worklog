@@ -1,0 +1,48 @@
+# Django
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+media/
+staticfiles/
+
+# Environments
+venv/
+.venv/
+env/
+ENV/
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+  
+# Logs
+*.log
+logs/
+
+# Coverage reports
+htmlcov/
+.coverage
+.cache
+
+# PyInstaller
+build/
+dist/
+
+# Jupyter
+.ipynb_checkpoints
+
+# Package management
+*.egg
+*.egg-info/
+dist/
+build/
+wheels/
